@@ -12,7 +12,7 @@
         "scalpel": "bash ./scripts/scalpel.sh"
     },
     "devDependencies": {
-        "@ton/blueprint": "^0.21.0",
+        "@ton/blueprint": "^0.47.1",
         "@ton/core": "^0.56.3",
         "@ton/crypto": "^3.2.0",
         "@ton/sandbox": "^0.20.0",
